@@ -1,3 +1,13 @@
+---
+title: "同一个 SQLite 小函数，为什么 C 起初比 Rust 慢？"
+created: 2026-11-10
+created_basis: git-first-add-author-date
+# created 采用 Git 首次添加提交的作者日期，不等同真实写作或原文发布日期。
+updated: 2026-12-01
+type: comparison
+tags: [comparison, research, evaluation]
+status: draft
+---
 # 同一个 SQLite 小函数，为什么 C 起初比 Rust 慢？
 
 Simon Willison｜2026-11-08
