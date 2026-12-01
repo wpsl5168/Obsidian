@@ -1,7 +1,7 @@
 ---
 title: "04-智能体架构与工作流设计"
 created: 2026-09-09
-updated: 2026-11-17
+updated: 2026-12-01
 type: meta
 tags: [meta]
 status: stable
@@ -32,7 +32,7 @@ status: stable
 
 - [[10-知识库/AI模型与Agent/04-智能体架构与工作流设计/4.2-工作流编排模式|工作流编排模式]]
 
-- [[10-知识库/AI模型与Agent/04-智能体架构与工作流设计/4.2.1-LangGraph深度实操|LangGraph 深度实操]]
+- [[10-知识库/AI模型与Agent/04-智能体架构与工作流设计/4.2.1-LangGraph深度实操|LangGraph 深度实操]] — 2026-12-01 修正fork配置、saver生命周期与子图映射；11项本地测试含SQLite跨进程恢复，不含真实业务写入。
 
 - [[10-知识库/AI模型与Agent/04-智能体架构与工作流设计/4.2.2-工作流工程最佳实践|工作流工程最佳实践]]
 

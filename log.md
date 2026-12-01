@@ -566,3 +566,11 @@ type: meta
 - 起始12篇缺头，修复4篇，并发新增1篇，结束仍9篇缺头；真实YAML问题涉及页39→36（解决4页、并发新增1页）。标准CRITICAL/WARN涉及页22→19。残留字段、tags与type/status问题保留明细，不改taxonomy、不宣称全库健康。
 - Phase 2远端SHA已核对：`1666deed8ae8579234b3ca7ec12b1def85fda7b4`。本阶段仅精确提交四篇元数据、一篇链接及日志；已脏研究索引、两篇未跟踪新稿与临时文件不纳入提交。审计基线不变，详细报告在任务工作区。
 
+## [2026-12-01] update | 每周维护 Phase 2：LangGraph与推理状态
+
+- 全库枚举925个Markdown，Schema区324页；AI专题35篇正文无符合短文加占位判据的空骨架，选较短陈旧的2篇更新。起始11页缺Frontmatter；真实YAML问题涉及38页，WikiLink目标与基础标题/block解析无候选，外链和普通Markdown链接未全量检查。
+- 更新LangGraph深度实操：修正state合并、静态断点授权边界、fork配置、Postgres context manager和父子映射；补发布复核及只读专家实例。更新推理模型工程化进阶：完整items续接、token账本、存储路线及SQL排错/迁移复核实例；同步两个最近README，不改首页。
+- 最终Markdown提取的25项测试通过（LangGraph 11、纯函数14），15个Python块语法通过。SQLite正常退出后分进程恢复已测；真实模型、PostgreSQL、业务写接口、进程强杀和多worker竞态未验收。固定依赖完整锁存在工作区；记录serializer默认值变更警告，不把教学环境当生产升级推荐。
+- 本轮控制为6篇正文：2篇内容，下一阶段4篇最早缺头稿。保留起始脏研究README和未提交新稿，未改taxonomy或审计基线。实际模型gpt-6-astra，未满足Sonnet指定，未改运行配置。
+- 审计、原件、来源及测试证据：`~/.hermes/workspaces/kb-weekly-2026-12-01/`。只精确提交本阶段两篇正文、两份README和本条日志。
+
