@@ -1,7 +1,7 @@
 ---
 title: "Agent与研发流程"
 created: 2026-09-09
-updated: 2026-12-01
+updated: 2026-12-05
 type: meta
 tags: [meta]
 status: stable
@@ -15,6 +15,8 @@ status: stable
 [[index|知识库首页]] · [[40-调研报告/AI技术与产品/README|上级入口]]
 
 ## 文档
+
+- [[40-调研报告/AI技术与产品/Agent与研发流程/2026-12-05-Ladybird首个测试版与Agent补齐网页功能|Ladybird：让 AI 对照测试补功能，新浏览器进展到了哪一步？]] — Simon Willison 原文要点梳理；独立组件、网页试用和Agent补缺，保留WPT通过数口径、具体模型未知、特定性能基准及alpha安全边界。
 
 - [[40-调研报告/AI技术与产品/Agent与研发流程/2026-12-01-把Python应用演示搬进浏览器|不另起应用服务器，怎样把 Python 应用的演示链接发给别人？]] — Simon Willison 原文要点梳理；URL指定环境、浏览器请求转发、多标签实例与SQLite版本对比，保留跨站权限、状态寿命、作者理解后发布和数据库迁移边界。
 

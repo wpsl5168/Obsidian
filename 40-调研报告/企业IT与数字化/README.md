@@ -1,7 +1,7 @@
 ---
 title: "企业IT与数字化"
 created: 2026-09-09
-updated: 2026-10-18
+updated: 2026-12-06
 type: meta
 tags: [meta]
 status: stable
@@ -15,6 +15,8 @@ status: stable
 [[index|知识库首页]] · [[40-调研报告/README|上级入口]]
 
 ## 专题调研
+
+- [[40-调研报告/企业IT与数字化/2026-12-06-Teams-Copilot通过MCP调用钉钉的可行性与接入方案|Teams Copilot通过MCP调用钉钉]] — 微软当前支持写动作；优先验证钉钉官方远程MCP直连，身份隔离或工具不足再适配；客户租户未联调。
 
 - [[40-调研报告/企业IT与数字化/2026-10-18-Copilot-Studio与Dataverse业务Lab设计|Copilot Studio与Dataverse业务Lab设计]] — 客户问题处理场景，查历史、对话建单、跨角色跟进；官方能力已核，客户租户未搭建验证。
 
