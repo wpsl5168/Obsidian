@@ -1,7 +1,7 @@
 ---
 title: "AI日报"
 created: 2026-09-09
-updated: 2026-12-05
+updated: 2026-12-06
 type: meta
 tags: [meta]
 status: stable
@@ -18,7 +18,9 @@ status: stable
 
 <details>
 
-<summary>2026-12 · 2份</summary>
+<summary>2026-12 · 3份</summary>
+
+- [[50-日报与动态/AI日报/2026-12-06|AI 圈日报 2026-12-06]]
 
 - [[50-日报与动态/AI日报/2026-12-05|AI 圈日报 2026-12-05]]
 
