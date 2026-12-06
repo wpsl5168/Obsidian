@@ -1,7 +1,7 @@
 ---
 title: "weekly-digest"
 created: 2026-09-09
-updated: 2026-12-01
+updated: 2026-12-06
 type: meta
 tags: [meta]
 status: stable
@@ -18,8 +18,10 @@ status: stable
 
 <details>
 
-<summary>周报与其他记录 · 116份</summary>
+<summary>周报与其他记录 · 117份</summary>
 
+
+- [[90-治理/weekly-digest/2026-W49-1206|Dream A 周度增量治理 · 12-06]]
 
 - [[90-治理/weekly-digest/2026-W49-1201|Dream A 周度增量治理 · 12-01]]
 

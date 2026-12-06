@@ -1,7 +1,7 @@
 ---
 title: "客户交付"
 created: 2026-09-09
-updated: 2026-09-28
+updated: 2026-12-06
 type: meta
 tags: [meta]
 status: stable
@@ -19,6 +19,8 @@ status: stable
 需求与范围 → 设计/选型 → 实施与测试 → 决策与历史。当前实施状态以最近核验记录及仓库为准。
 
 ## 分区
+
+- [[20-项目/客户交付/2026-12-06-钉钉CLI-MCP与Copilot-Connector设计|钉钉CLI MCP与Copilot Connector设计]] — 待批准设计；飞书V2式自助OAuth、按用户隔离Runner、群消息查询/发送；未编码部署。[手机离线阅读版](../../assets/dingtalk-cli-mcp/2026-12-06-设计.html)。
 
 - [[20-项目/客户交付/2026-09-28-FeishuMCP多用户自助授权改造方案|FeishuMCP多用户自助授权改造方案]] — 2026-09-28待审批方案；部分基础模块已离线测试，完整授权流程尚未部署及真实Copilot验收。
 
