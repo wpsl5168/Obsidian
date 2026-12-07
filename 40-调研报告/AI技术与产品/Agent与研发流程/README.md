@@ -1,7 +1,7 @@
 ---
 title: "Agent与研发流程"
 created: 2026-09-09
-updated: 2026-12-05
+updated: 2026-12-07
 type: meta
 tags: [meta]
 status: stable
@@ -15,6 +15,8 @@ status: stable
 [[index|知识库首页]] · [[40-调研报告/AI技术与产品/README|上级入口]]
 
 ## 文档
+
+- [[40-调研报告/AI技术与产品/Agent与研发流程/2026-12-07-用好AI为什么需要敢于不同意它|用好 AI，为什么需要敢于不同意它？]] — Sean Goedecke 原文要点梳理；自主委派、选择性采纳与人的责任，保留被模型说服弃稿的反例、写作与编程比例差异及个人经验边界。
 
 - [[40-调研报告/AI技术与产品/Agent与研发流程/2026-12-05-Ladybird首个测试版与Agent补齐网页功能|Ladybird：让 AI 对照测试补功能，新浏览器进展到了哪一步？]] — Simon Willison 原文要点梳理；独立组件、网页试用和Agent补缺，保留WPT通过数口径、具体模型未知、特定性能基准及alpha安全边界。
 
