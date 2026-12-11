@@ -1,7 +1,7 @@
 ---
 title: "Agent与研发流程"
 created: 2026-09-09
-updated: 2026-12-08
+updated: 2026-12-11
 type: meta
 tags: [meta]
 status: stable
@@ -15,6 +15,8 @@ status: stable
 [[index|知识库首页]] · [[40-调研报告/AI技术与产品/README|上级入口]]
 
 ## 文档
+
+- [[40-调研报告/AI技术与产品/Agent与研发流程/2026-12-11-dbshare把文件留在用户的数据服务器|分享数据库的网站，为什么不必替用户保管文件？]] — Simon Willison 原文要点梳理；用户PDS托管、浏览器直传直读及分范围授权，保留Spaces公开测试状态、私有数据权限、作者托管责任判断及name参数未知的边界。
 
 - [[40-调研报告/AI技术与产品/Agent与研发流程/2026-12-08-ty1.0更快检查Python与类型推断取舍|ty 1.0：更快地检查 Python，也更细地理解代码]] — Charlie Marsh / Astral 原文要点梳理；增量反馈、上下文推断、框架适配与渐进迁移，保留基准条件、可选严格规则、脚本集成预览状态及未来计划边界。
 
