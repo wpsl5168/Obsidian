@@ -610,3 +610,12 @@ type: meta
 - 完整问题清单、原件、来源与测试存 `~/.hermes/workspaces/kb-weekly-2026-12-29/`；起始Git干净，仅精确提交本阶段两份文档及此日志。
 
 
+## [2026-12-29] update | 每周维护 Phase 3：五篇研究稿补Frontmatter
+
+- 为11月15日浏览器图像修补、18日Agent记忆、20日外部沙箱、21日curl重写、25日Muru发布五篇稿件补Frontmatter。title采用正文H1，type为research，status保守设draft；created明确注明Git首次添加提交作者日期并记录commit，不等同真实写作日期。
+- 五篇原正文逐字节保全，全部已有最近README入口，不重复添加。未改taxonomy、已有业务标签、目录或首页；未发现需修的WikiLink，未凭脚本零告警宣称所有链接健康。
+- 复验943个Markdown、333个Schema页面：缺Frontmatter 13→8，真实YAML问题涉及页40→35；标准CRITICAL/WARN涉及页24→19，WARN保持63，INFO为567。仍有8篇缺头及字段、标签、状态/类型问题，明细保存在任务工作区。
+- 本轮1篇内容加5篇元数据达到6篇正文上限；最终Markdown代码18项测试通过。普通Markdown链接、复杂插件锚点和全库外链未全面核验，未调用生产检索、身份或模型服务。
+- Phase 2远端已核SHA：`9ca673a5c5d9942c3aa10375ef972bcb314e294c`。本阶段仅提交五篇元数据与日志，推送后回读远端；最终保全验证与报告见 `~/.hermes/workspaces/kb-weekly-2026-12-29/`。
+
+

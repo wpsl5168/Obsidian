@@ -1,3 +1,15 @@
+---
+title: AI 把 curl 重写成 Rust 后，维护的问题才刚开始
+created: '2026-11-25'
+type: research
+tags:
+- research
+- agentic-coding
+status: draft
+updated: '2026-12-29'
+created_basis: Git首次添加提交作者日期；非真实撰写日期
+created_commit: ead156f809ec39e1d4eab19690c19b442f751e34
+---
 # AI 把 curl 重写成 Rust 后，维护的问题才刚开始
 
 原文：Actual curl rewrites in rust
